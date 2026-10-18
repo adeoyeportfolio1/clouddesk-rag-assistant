@@ -1,0 +1,52 @@
+[
+    {
+        "question": "What is the refund window for CloudDesk?",
+        "expected_keywords": ["30", "days"],
+        "category": "refund"
+    },
+    {
+        "question": "Can I get a refund after 45 days?",
+        "expected_keywords": ["48", "hours"],
+        "category": "refund"
+    },
+    {
+        "question": "How long does a refund take to process?",
+        "expected_keywords": ["5", "business", "days"],
+        "category": "refund"
+    },
+    {
+        "question": "How do I reset my password?",
+        "expected_keywords": ["forgot", "password"],
+        "category": "login"
+    },
+    {
+        "question": "What should I check first if I can't log in?",
+        "expected_keywords": ["caps", "lock"],
+        "category": "login"
+    },
+    {
+        "question": "What encryption is used to protect my files?",
+        "expected_keywords": ["aes-256", "encryption"],
+        "category": "data"
+    },
+    {
+        "question": "How often are backups performed?",
+        "expected_keywords": ["6", "hours"],
+        "category": "data"
+    },
+    {
+        "question": "What are the CloudDesk subscription plans?",
+        "expected_keywords": ["basic", "pro", "enterprise"],
+        "category": "billing"
+    },
+    {
+        "question": "How long is my data kept after I cancel?",
+        "expected_keywords": ["30", "days"],
+        "category": "cancellation"
+    },
+    {
+        "question": "How long do I wait for a standard support ticket response?",
+        "expected_keywords": ["4", "business", "hours"],
+        "category": "support"
+    }
+]
