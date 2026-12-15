@@ -17,3 +17,18 @@
 - With constraint: [did the AI invent a ticket? yes/no]
 - Without constraint: [did the AI invent a ticket? yes/no]
 - Lesson: [what did you learn about negative constraints?]
+
+## Finding 1 - Negative constraints work
+- Evidence: Exp D with empty ticket → AI did not invent a ticket
+- Lesson: "Do NOT invent X. Use only: Y" is reliable
+
+## Finding 2 - Commitment rules were ignored in all 4 runs
+- Evidence: no run mentioned priority or response time
+- Lesson: long prompts cause instruction dilution
+
+## Finding 3 - Hallucinations appear even with constraints
+- Evidence: Exp C invented "financial concern"; Exp D invented "high priority of your work"
+- Lesson: prompt-only approaches have a ceiling
+
+## Finding 4 - The fix is structured output
+-
