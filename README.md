@@ -51,3 +51,9 @@ This project uses **Retrieval-Augmented Generation (RAG)** to ground every answe
    ```bash
    git clone https://github.com/adeleke-portfolio/clouddesk-rag-assistant.git
    cd clouddesk-rag-assistant
+
+## Copyright and usage
+
+Copyright (c) 2026 ADEOYE. All rights reserved.
+
+No part of this project may be copied, reproduced, redistributed, sublicensed, sold, modified, or used to create derivative works without prior written permission from the copyright holder.
