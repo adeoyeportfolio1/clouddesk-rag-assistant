@@ -2,7 +2,7 @@
 
 A retrieval augmented support assistant that answers only from the official CloudDesk policy document, cites the section it used, and refuses questions it cannot ground. I built it to replace a support chatbot that hallucinated policy details customers acted on.
 
-**Live demo:** add URL after deploy
+**Live demo:** https://clouddesk-rag-assistant.streamlit.app
 **Eval score:** 42 / 45 (93%) | **In scope:** 15/15 (100%) | **Refusal:** 20/22 (91%)
 **Stack:** Python 3.14 | Gemini (`google-genai` 2.25.0) | ChromaDB 1.5.9 | Streamlit 1.62.0
 
