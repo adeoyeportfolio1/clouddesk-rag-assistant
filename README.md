@@ -399,3 +399,11 @@ Honest failures read better than a clean number. 42/45 with a documented breakdo
 Verify, do not trust. I checked that .env was never in git history, not assumed it, because the .gitignore diff showed it was added late. The key shape check (AIza and 39 chars) exists because I once pasted the wrong kind of credential and got 400 INVALID_ARGUMENT.
 
 The tooling is the tooling. PowerShell vs cmd, less swallowing git output, Notepad opening behind the shell. None of these are the problem I was solving, but each one cost real time to diagnose. Learning to say "the command is going to the wrong place" quickly is a productivity skill.
+
+---
+
+## Copyright and usage
+
+Copyright (c) 2026 ADEOYE. All rights reserved.
+
+No part of this project may be copied, reproduced, redistributed, sublicensed, sold, modified, or used to create derivative works without prior written permission from the copyright holder.
