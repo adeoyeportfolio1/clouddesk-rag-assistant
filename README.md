@@ -211,7 +211,7 @@ python -m pytest -v
 2. Add a similarity threshold gate only if out of scope refusal ever drops below 100%.
 3. Add a second policy document to prove multi document routing.
 4. Hash the policy file on startup to detect staleness.
-5. Deploy to Streamlit Community Cloud and record a 60 second demo.
+5. Record a 60 second demo video showing one grounded answer and one refusal.
 
 ---
 
