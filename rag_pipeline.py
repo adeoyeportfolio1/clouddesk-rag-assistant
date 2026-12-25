@@ -40,7 +40,6 @@ print(f"Loaded {len(full_text)} characters from clouddesk_policy.txt")
 # ============================================================
 print("\n=== STEP 2: SPLITTING INTO CHUNKS ===\n")
 
-# Split on double newlines (blank lines between sections)
 chunks = [c.strip() for c in full_text.split("\n\n") if c.strip()]
 
 print(f"Created {len(chunks)} chunks:")
@@ -92,21 +91,21 @@ def ask(question):
         print(f"  [{i+1}] {first_line[:60]}...")
     print()
 
-    # 3. Build the prompt with the retrieved context
+    # 3. Build the prompt with the retrieved context (tightened for reasoning)
     context = "\n\n".join(retrieved_chunks)
-    prompt = f"""
-You are a CloudDesk customer support agent.
-Answer the customer's question using ONLY the information in the context below.
-If the answer is not in the context, say "I don't have that information. Please contact support."
-
-CONTEXT:
-{context}
-
-CUSTOMER QUESTION:
-{question}
-
-ANSWER:
-"""
+    prompt = (
+        "You are a CloudDesk customer support agent.\n"
+        "Answer the customer's question using ONLY the information in the context below.\n\n"
+        "Rules:\n"
+        "1. If the context contains the facts needed to answer the question - even if you must combine "
+        "facts, apply a condition, or reason about dates/numbers - ANSWER the question directly.\n"
+        "2. Only if the question is about a topic the context does not cover at all, "
+        'respond exactly: "I don\'t have that information. Please contact support."\n'
+        "3. Never invent facts, numbers, or policies that are not in the context.\n\n"
+        f"CONTEXT:\n{context}\n\n"
+        f"CUSTOMER QUESTION:\n{question}\n\n"
+        "ANSWER:\n"
+    )
 
     # 4. Send to the LLM
     response = client.models.generate_content(
@@ -119,7 +118,7 @@ ANSWER:
     print("\n" + "=" * 60 + "\n")
 
 
-# --- Test questions ---
-ask("Can I get a refund after 45 days?")
-ask("How do I reset my password?")
-ask("Do you offer a free plan?")
+if __name__ == "__main__":
+    ask("Can I get a refund after 45 days?")
+    ask("How do I reset my password?")
+    ask("Do you offer a free plan?")

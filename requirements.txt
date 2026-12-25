@@ -1,0 +1,15 @@
+# Core RAG pipeline
+google-genai==2.25.0
+chromadb==1.5.9
+python-dotenv==1.2.3
+
+# Web UI
+streamlit==1.62.0
+
+# Frameworks (demos in langchain_*.py, langgraph_*.py, agent_demo.py)
+langchain==1.4.3
+langchain-google-genai==4.4.0
+langgraph==1.2.11
+
+# Testing
+pytest==9.1.1
